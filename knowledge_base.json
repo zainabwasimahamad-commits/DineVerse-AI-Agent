@@ -1,0 +1,175 @@
+{
+  "restaurant": {
+    "name": "DineVerse",
+    "tagline": "Where Every Meal Meets Intelligence.",
+    "assistant": "DineBot",
+    "currency": "PKR",
+    "opening_hours": "12:00 PM - 11:00 PM",
+    "delivery_time": "30-45 minutes",
+    "delivery_fee": 200,
+    "address": "Karachi, Pakistan"
+  },
+  "menu": [
+    {
+      "id": 1,
+      "name": "Chicken Corn Soup",
+      "category": "Starters",
+      "price": 350,
+      "description": "Warm and delicious chicken corn soup."
+    },
+    {
+      "id": 2,
+      "name": "Vegetable Spring Rolls",
+      "category": "Starters",
+      "price": 300,
+      "description": "Crispy rolls filled with fresh vegetables."
+    },
+    {
+      "id": 3,
+      "name": "Dahi Baray",
+      "category": "Starters",
+      "price": 250,
+      "description": "Soft lentil dumplings served with yogurt."
+    },
+    {
+      "id": 4,
+      "name": "Fish Fingers",
+      "category": "Starters",
+      "price": 550,
+      "description": "Crispy golden fish fingers."
+    },
+    {
+      "id": 5,
+      "name": "Chicken Karahi",
+      "category": "Main Course",
+      "price": 1400,
+      "description": "Traditional spicy chicken karahi."
+    },
+    {
+      "id": 6,
+      "name": "Mutton Karahi",
+      "category": "Main Course",
+      "price": 2200,
+      "description": "Traditional mutton karahi with rich spices."
+    },
+    {
+      "id": 7,
+      "name": "Chicken Biryani",
+      "category": "Main Course",
+      "price": 450,
+      "description": "Aromatic rice cooked with spicy chicken."
+    },
+    {
+      "id": 8,
+      "name": "Daal Makhani",
+      "category": "Main Course",
+      "price": 650,
+      "description": "Creamy lentils with traditional spices."
+    },
+    {
+      "id": 9,
+      "name": "Grilled Chicken",
+      "category": "Main Course",
+      "price": 1100,
+      "description": "Juicy grilled chicken with special seasoning."
+    },
+    {
+      "id": 10,
+      "name": "Beef Burger",
+      "category": "Main Course",
+      "price": 850,
+      "description": "Juicy beef patty with fresh vegetables."
+    },
+    {
+      "id": 11,
+      "name": "Vegetable Alfredo Pasta",
+      "category": "Main Course",
+      "price": 850,
+      "description": "Creamy pasta with fresh vegetables."
+    },
+    {
+      "id": 12,
+      "name": "Chicken Tikka",
+      "category": "BBQ & Breads",
+      "price": 550,
+      "description": "Traditional spicy grilled chicken tikka."
+    },
+    {
+      "id": 13,
+      "name": "Beef Seekh Kebab",
+      "category": "BBQ & Breads",
+      "price": 650,
+      "description": "Juicy beef kebabs with aromatic spices."
+    },
+    {
+      "id": 14,
+      "name": "Malai Boti",
+      "category": "BBQ & Breads",
+      "price": 700,
+      "description": "Creamy and tender grilled chicken pieces."
+    },
+    {
+      "id": 15,
+      "name": "Tandoori Roti",
+      "category": "BBQ & Breads",
+      "price": 40,
+      "description": "Fresh traditional tandoori roti."
+    },
+    {
+      "id": 16,
+      "name": "Garlic Naan",
+      "category": "BBQ & Breads",
+      "price": 120,
+      "description": "Fresh naan topped with garlic."
+    },
+    {
+      "id": 17,
+      "name": "Gulab Jamun",
+      "category": "Desserts",
+      "price": 200,
+      "description": "Soft traditional sweet dumplings."
+    },
+    {
+      "id": 18,
+      "name": "Kheer",
+      "category": "Desserts",
+      "price": 250,
+      "description": "Traditional creamy rice pudding."
+    },
+    {
+      "id": 19,
+      "name": "Chocolate Brownie",
+      "category": "Desserts",
+      "price": 350,
+      "description": "Rich chocolate brownie."
+    },
+    {
+      "id": 20,
+      "name": "Mint Margarita",
+      "category": "Drinks",
+      "price": 300,
+      "description": "Refreshing mint and lime drink."
+    },
+    {
+      "id": 21,
+      "name": "Lassi",
+      "category": "Drinks",
+      "price": 200,
+      "description": "Traditional chilled yogurt drink."
+    },
+    {
+      "id": 22,
+      "name": "Soft Drink",
+      "category": "Drinks",
+      "price": 150,
+      "description": "Chilled soft drink."
+    },
+    {
+      "id": 23,
+      "name": "Mineral Water",
+      "category": "Drinks",
+      "price": 100,
+      "description": "Bottled drinking water."
+    }
+  ]
+}
